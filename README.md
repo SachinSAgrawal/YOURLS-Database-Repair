@@ -1,4 +1,4 @@
-# Database Repair
+# Database Repair [![Listed in Awesome YOURLS!](https://img.shields.io/badge/Awesome-YOURLS-C5A3BE)](https://github.com/YOURLS/awesome-yourls/)
 
 Deleted some links from your database? Then this plugin is for you! <br>
 Developed for Your Own URL Shortener ([YOURLS](https://yourls.org)) `v1.10.4` and above.
