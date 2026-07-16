@@ -21,7 +21,7 @@ Say you deleted some links from your database, but now the click ID and total cl
 ## Installation
 1. In `/user/plugins`, create a new folder named `database-repair`.
 2. Download the `plugin.php` file from this repository and add it to that folder.
-4. Go to the Plugins admin page (eg. `http://sho.rt/admin/plugins.php`) and activate it.
+3. Go to the Plugins admin page (eg. `http://sho.rt/admin/plugins.php`) and activate it.
 
 Alternatively, this plugin is compatible with both [Download Plugins](https://github.com/krissss/yourls-download-plugin) and [Download Delete](https://github.com/SachinSAgrawal/YOURLS-Download-Delete), so copy and paste the URL of this repository and set the branch to be `main` to install it.
 
